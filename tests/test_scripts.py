@@ -461,9 +461,17 @@ class VerifyHarnessTest(TempDirTestCase):
         self.complete_level2()
         write(self.tmp / ".github" / "pull_request_template.md", "## Summary\n")
         write(self.tmp / ".envrc", "git config core.hooksPath Build/hooks\n")
+        # Level 3 also requires the shipped-checkpoints declaration and the CI
+        # job that runs it (verify-harness.sh from agent-harness-skill v1.9.0).
+        write(self.tmp / ".harness" / "checkpoints.yml", "skills: []\n")
+        write(
+            self.tmp / ".github" / "workflows" / "harness-checkpoints.yml",
+            "jobs:\n  cp:\n    steps:\n      - run: bash run-shipped-checkpoints.sh\n",
+        )
         result = self.verify()
         self.assertEqual(result.returncode, 0, result.stdout)
         self.assertIn("Git hooks auto-setup via .envrc", result.stdout)
+        self.assertIn("shipped checkpoints are declared and run in CI", result.stdout)
         self.assertIn(
             "Summary: Level 3 COMPLETE | 0 error(s), 0 warning(s)", result.stdout
         )
