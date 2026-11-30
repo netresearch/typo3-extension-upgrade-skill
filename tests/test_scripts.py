@@ -39,6 +39,11 @@ ENV = {
     "GIT_COMMITTER_EMAIL": "test@example.invalid",
 }
 ENV.pop("GITHUB_ACTIONS", None)
+# verify-harness.sh (agent-harness-skill v1.11.0) also picks its platform from
+# GITLAB_CI and PLATFORM; a value inherited from the caller would switch the
+# GitHub fixtures to GitLab or Forgejo.
+ENV.pop("GITLAB_CI", None)
+ENV.pop("PLATFORM", None)
 
 # One entry per check function of scan-deprecations.sh, in the order of its
 # `labels` array: the label the script prints, and a file (path relative to
