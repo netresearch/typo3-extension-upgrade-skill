@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 # A/B test: WITHOUT skill vs WITH skill
 # Measures: output volume (chars), assertion pass rate, specificity
 set -euo pipefail
