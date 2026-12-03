@@ -1,11 +1,11 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 
 # TYPO3 Extension Upgrade Skill
 
 A Claude Code skill for systematically upgrading TYPO3 extensions to newer LTS versions.
 
-**Developed by [Netresearch DTT GmbH](https://www.netresearch.de/)**
+**Developed by [Lufox Digital GmbH](https://www.lufox.de/)**
 
 ## 🔌 Compatibility
 
@@ -54,7 +54,7 @@ This skill is for **extension developers** upgrading extension code. It does NOT
 
 ### Marketplace (Recommended)
 
-Add the [Netresearch marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills:
+Add the [Lufox marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills:
 
 ```bash
 # Claude Code
@@ -184,7 +184,7 @@ A passing run prints a dot per test and ends with `OK` and exit code 0. A failur
 
 ## Governance and policies
 
-This repository follows the Netresearch organisation policies:
+This repository follows the Lufox organisation policies:
 
 - [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles, and how decisions are made and disputes resolved.
 - [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
@@ -200,13 +200,6 @@ Checks that run on pull requests in this repository:
 - Pull requests to `main`: `security.yml` with Betterleaks (secret scanning), zizmor (workflow static analysis), dependency review (fails on vulnerabilities of severity high or above), Composer Audit and Opengrep SAST (which findings fail the check is set by the [organisation rule](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast)), and CodeQL (`codeql / Analyze (actions)`, `codeql / Analyze (python)`); Harness Verification (`harness-verify.yml`) and Template Drift (`check-template-drift.yml`).
 - Secret detection: Betterleaks in `security.yml` on pull requests to `main` and pushes to `main`, and GitHub secret scanning with push protection, which is enabled for this repository.
 
-## Author
-
-**Netresearch DTT GmbH**
-[https://www.netresearch.de/](https://www.netresearch.de/)
-
-Netresearch is a Leipzig-based technology company specializing in e-commerce, logistics, and TYPO3 solutions. With extensive experience in TYPO3 extension development and maintenance, Netresearch contributes to the TYPO3 ecosystem through open-source extensions and community involvement.
-
 ## License
 
 This project uses split licensing:
@@ -216,6 +209,4 @@ This project uses split licensing:
 
 See the individual license files for full terms.
 
-## Credits
-
-Developed and maintained by [Netresearch DTT GmbH](https://www.netresearch.de/).
+Copyright (c) 2025-2026 [Lufox Digital GmbH](https://www.lufox.de/)
