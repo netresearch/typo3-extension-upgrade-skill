@@ -20,7 +20,7 @@
         "ai-agent-skill": "skills/typo3-extension-upgrade/SKILL.md"
     },
     "support": {
-        "issues": "https://github.com/netresearch/typo3-extension-upgrade-skill/issues",
-        "source": "https://github.com/netresearch/typo3-extension-upgrade-skill"
+        "issues": "https://github.com/lufox-digital/typo3-extension-upgrade-skill/issues",
+        "source": "https://github.com/lufox-digital/typo3-extension-upgrade-skill"
     }
 }

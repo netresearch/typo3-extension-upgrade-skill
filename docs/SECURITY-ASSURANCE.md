@@ -3,7 +3,7 @@
 
 # Security Assurance Case
 
-This document states what users of the typo3-extension-upgrade skill can and cannot expect in terms of security, and argues why the expectations hold. Every claim names the file that implements it. Vulnerabilities are reported privately as described in the [organisation security policy](https://github.com/netresearch/.github/blob/main/SECURITY.md).
+This document states what users of the typo3-extension-upgrade skill can and cannot expect in terms of security, and argues why the expectations hold. Every claim names the file that implements it. Vulnerabilities are reported privately as described in the [organisation security policy](https://github.com/lufox-digital/.github/blob/main/SECURITY.md).
 
 ## What the project ships
 

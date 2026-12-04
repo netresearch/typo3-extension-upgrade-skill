@@ -23,7 +23,7 @@ mechanical:
   # === RECTOR CONFIGURATION ===
   # Accept both root and Build/ subdirectory layouts (common in extensions that
   # keep testing/CI tooling under Build/). Build/rector/rector.php is the
-  # Netresearch default when using a split Build/ structure.
+  # Lufox default when using a split Build/ structure.
   #
   # TU-02, TU-03, TU-56 and TU-57 must judge ONE configuration, or they can
   # disagree about which file is authoritative on an extension that carries

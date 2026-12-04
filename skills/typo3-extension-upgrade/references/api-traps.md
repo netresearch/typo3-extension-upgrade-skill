@@ -450,7 +450,7 @@ returns one from `initialize<Name>Action()` (or from `initializeAction()` on
 v12). Where the guarded
 object comes from a form, the guard is the only protection: the
 `__trustedProperties` HMAC signs the `__identity` field's name but not the uid
-it holds — see the [security-audit skill](https://github.com/netresearch/security-audit-skill),
+it holds — see the [security-audit skill](https://github.com/lufox-digital/security-audit-skill),
 `references/modern-attacks.md` → *TYPO3: The HMAC Does Not Sign the
 `__identity` Value (IDOR)*.
 
