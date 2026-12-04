@@ -813,7 +813,7 @@ private function getRemoteAddress(): string
 
 The migration is safe across the entire supported range with **no compatibility shims**: `NormalizedParams` has been part of TYPO3 since v9.4, and `normalizedParams` has been a request attribute since v10. Just migrate to `NormalizedParams` in one step -- it works on v12.4 / v13.4 / v14.3 unchanged, and silences the v14.3 deprecation.
 
-**Reference migration**: [netresearch/t3x-nr-passkeys-be commit b2cfd8e](https://github.com/lufox-digital/t3x-nr-passkeys-be/commit/b2cfd8e) (v14.3 upgrade [#57](https://github.com/lufox-digital/t3x-nr-passkeys-be/pull/57)).
+**Reference migration**: [lufox-digital/t3x-nr-passkeys-be commit b2cfd8e](https://github.com/lufox-digital/t3x-nr-passkeys-be/commit/b2cfd8e) (v14.3 upgrade [#57](https://github.com/lufox-digital/t3x-nr-passkeys-be/pull/57)).
 
 **No Rector rule yet** (as of v14.3 / typo3-rector 3.x). Manual `grep` + replace required.
 
