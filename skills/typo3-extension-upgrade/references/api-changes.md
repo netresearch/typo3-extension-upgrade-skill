@@ -392,7 +392,7 @@ grep -rn "BackendUtility::wrapClickMenuOnIcon\|getClickMenuOnIconTagParameters" 
 
 ## v12 → v13 Upgrade
 
-The `$TSFE` properties deprecated below are fully removed in v14.0 — see typo3-conformance's canonical [`v14-deprecations.md`](https://github.com/netresearch/typo3-conformance-skill/blob/main/skills/typo3-conformance/references/v14-deprecations.md) §1.3 (`TypoScriptFrontendController` removal, #107831) for the removal fact. This section keeps the v13 migration execution: search patterns and fix code.
+The `$TSFE` properties deprecated below are fully removed in v14.0 — see typo3-conformance's canonical [`v14-deprecations.md`](https://github.com/lufox-digital/typo3-conformance-skill/blob/main/skills/typo3-conformance/references/v14-deprecations.md) §1.3 (`TypoScriptFrontendController` removal, #107831) for the removal fact. This section keeps the v13 migration execution: search patterns and fix code.
 
 ### Doctrine DBAL 4: QueryBuilder execute() removed
 
@@ -497,7 +497,7 @@ grep -rn "'type'\s*=>\s*'text'" Configuration/TCA/
 
 ## v13 → v14 Upgrade
 
-For the full v14 removal and deprecation fact catalog, see typo3-conformance's canonical [`v14-deprecations.md`](https://github.com/netresearch/typo3-conformance-skill/blob/main/skills/typo3-conformance/references/v14-deprecations.md). This section keeps upgrade execution: search patterns and fix code.
+For the full v14 removal and deprecation fact catalog, see typo3-conformance's canonical [`v14-deprecations.md`](https://github.com/lufox-digital/typo3-conformance-skill/blob/main/skills/typo3-conformance/references/v14-deprecations.md). This section keeps upgrade execution: search patterns and fix code.
 
 ### TypoScript/TSconfig Callables Require #[AsAllowedCallable] Attribute (Critical)
 
@@ -813,7 +813,7 @@ private function getRemoteAddress(): string
 
 The migration is safe across the entire supported range with **no compatibility shims**: `NormalizedParams` has been part of TYPO3 since v9.4, and `normalizedParams` has been a request attribute since v10. Just migrate to `NormalizedParams` in one step -- it works on v12.4 / v13.4 / v14.3 unchanged, and silences the v14.3 deprecation.
 
-**Reference migration**: [netresearch/t3x-nr-passkeys-be commit b2cfd8e](https://github.com/netresearch/t3x-nr-passkeys-be/commit/b2cfd8e) (v14.3 upgrade [#57](https://github.com/netresearch/t3x-nr-passkeys-be/pull/57)).
+**Reference migration**: [lufox-digital/t3x-nr-passkeys-be commit b2cfd8e](https://github.com/lufox-digital/t3x-nr-passkeys-be/commit/b2cfd8e) (v14.3 upgrade [#57](https://github.com/lufox-digital/t3x-nr-passkeys-be/pull/57)).
 
 **No Rector rule yet** (as of v14.3 / typo3-rector 3.x). Manual `grep` + replace required.
 

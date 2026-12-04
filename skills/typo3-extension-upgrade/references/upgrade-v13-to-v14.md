@@ -319,7 +319,7 @@ on a 13.4 site without the package the wizard's parent class does not exist
 while the service scan of `Classes/` still finds the wizard, so the class
 cannot load and the migration cannot run. A 14-only extension extends the
 `Core` class and needs no `cms-install`. Seen on
-[netresearch/t3x-nr-saml-auth#135](https://github.com/netresearch/t3x-nr-saml-auth/pull/135),
+[lufox-digital/t3x-nr-saml-auth#135](https://github.com/lufox-digital/t3x-nr-saml-auth/pull/135),
 where CodeRabbit found it after the push.
 
 When the previous extension line supports 12.4 + 13.4 and the new one
@@ -337,7 +337,7 @@ These are **not** v14.0 breakers — code keeps working — but you should migra
 
 > ⚠️ **AI-assistant warning**: Don't trust Gemini Code Assist on `getIndpEnv()` deprecation timing. It has hallucinated v13.0 deprecation / v14.0 removal, and falsely claimed `NormalizedParams::createFromServerParams()` was removed in v14.0 in favour of a non-existent `NormalizedParamsFactory`. All three claims are wrong — verified false against `typo3/cms-core` v14.3.0 vendor source. Always grep the `@deprecated` annotation in `vendor/typo3/cms-core/` to confirm.
 
-The migration is safe across **v12.4 + v13.4 + v14.3** without compatibility shims — `NormalizedParams` is in core since v9.4, `normalizedParams` request attribute since v10. Reference migration: [netresearch/t3x-nr-passkeys-be commit b2cfd8e](https://github.com/netresearch/t3x-nr-passkeys-be/commit/b2cfd8e) (v14.3 upgrade [PR #57](https://github.com/netresearch/t3x-nr-passkeys-be/pull/57)).
+The migration is safe across **v12.4 + v13.4 + v14.3** without compatibility shims — `NormalizedParams` is in core since v9.4, `normalizedParams` request attribute since v10. Reference migration: [lufox-digital/t3x-nr-passkeys-be commit b2cfd8e](https://github.com/lufox-digital/t3x-nr-passkeys-be/commit/b2cfd8e) (v14.3 upgrade [PR #57](https://github.com/lufox-digital/t3x-nr-passkeys-be/pull/57)).
 
 ### FAL / File handling
 
